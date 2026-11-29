@@ -34,14 +34,16 @@ export const copy = {
     aboutBio:
       "Lulusan Informatika Universitas Jenderal Soedirman dengan pengalaman mengembangkan aplikasi dari antarmuka hingga backend. Saya menikmati proses memahami masalah, merancang solusi, dan memastikan aplikasi bekerja dengan baik saat digunakan.",
     aboutDetail:
-      "Pengalaman saya mencakup aplikasi fintech di PT Bimasakti Multi Sinergi, pengembangan produk dan otomasi AI di Ozolab, serta sistem rumah sakit dan LMS di CV Jenderal Solusi Digital.",
+      "Pengalaman saya mencakup aplikasi fintech di PT Bimasakti Multi Sinergi, pengembangan produk dan otomasi AI di Ozolab ID, serta sistem rumah sakit dan LMS di CV Jenderal Solusi Digital.",
     education: "PENDIDIKAN",
     degree: "Sarjana Informatika",
     university: "Universitas Jenderal Soedirman",
     educationDate: "Agustus 2022 — Maret 2026",
     gpa: "IPK",
     thesis:
-      "Skripsi: tutor personal berbasis Large Language Model dengan metode Retrieval-Augmented Generation (RAG) di Learning Management System.",
+      "Skripsi: integrasi tutor personal berbasis Large Language Model dengan metode Retrieval-Augmented Generation (RAG) ke dalam LMS untuk respons yang akurat dan selaras dengan kurikulum.",
+    labAssistant:
+      "Asisten Praktikum untuk 2 mata kuliah inti (Pemrograman Web dan Jaringan Komputer), membimbing praktikum, debugging, dan penilaian mahasiswa.",
     skillsLabel: "TEKNOLOGI & CARA SAYA BEKERJA",
     skillTitles: [
       "Pengembangan web",
@@ -56,10 +58,14 @@ export const copy = {
     experienceTitle: "Belajar, membangun,\ndan terus berkembang.",
     experienceIntro:
       "Pengalaman langsung mengubah kebutuhan bisnis menjadi fitur yang siap digunakan.",
-    community: "Berbagi pengetahuan",
+    community: "Pengalaman organisasi",
+    communityOrg:
+      "Himpunan Mahasiswa Informatika / Paguyuban Sinau Programming — Purbalingga",
     communityRole: "Programming Instructor",
-    communityDescription:
-      "Mengajar HTML, CSS, JavaScript dasar, VS Code, dan GitHub melalui materi terstruktur, sesi praktik, serta mini-project untuk peserta pemula.",
+    communityDetails: [
+      "Mengajar HTML, CSS, dan dasar JavaScript kepada 50+ peserta pemula melalui modul terstruktur dan live coding hingga mampu membuat halaman web fungsional pertama mereka.",
+      "Memperkenalkan alur kerja VS Code dan GitHub serta merancang mini-project praktik langsung untuk melatih pemecahan masalah saat pertemuan tatap muka.",
+    ],
     communityDate: "Sep — Okt 2024",
     workLabel: "03 / PROYEK PILIHAN",
     workTitle: "Beberapa hal\nyang saya bangun.",
@@ -120,14 +126,16 @@ export const copy = {
     aboutBio:
       "An Informatics graduate from Jenderal Soedirman University with experience building applications from interface to backend. I enjoy understanding problems, designing solutions, and making sure applications work well for the people using them.",
     aboutDetail:
-      "My experience spans fintech applications at PT Bimasakti Multi Sinergi, product development and AI automation at Ozolab, and hospital systems and an LMS at CV Jenderal Solusi Digital.",
+      "My experience spans fintech applications at PT Bimasakti Multi Sinergi, product development and AI automation at Ozolab ID, and hospital systems and an LMS at CV Jenderal Solusi Digital.",
     education: "EDUCATION",
     degree: "Bachelor of Informatics",
     university: "Jenderal Soedirman University",
     educationDate: "August 2022 — March 2026",
     gpa: "GPA",
     thesis:
-      "Thesis: a Large Language Model personal tutor using Retrieval-Augmented Generation (RAG) in a Learning Management System.",
+      "Thesis: integrating a RAG-based LLM personal tutor into an LMS with document retrieval for accurate, curriculum-aligned responses.",
+    labAssistant:
+      "Lab Assistant for 2 core courses (Web Programming and Computer Networks), guiding students through practical labs, debugging, and hands-on assessments.",
     skillsLabel: "TECHNOLOGY & HOW I WORK",
     skillTitles: [
       "Web development",
@@ -142,10 +150,14 @@ export const copy = {
     experienceTitle: "Always learning.\nAlways building.",
     experienceIntro:
       "Hands-on experience turning business requirements into production-ready features.",
-    community: "Sharing knowledge",
+    community: "Organizational experience",
+    communityOrg:
+      "Himpunan Mahasiswa Informatika / Paguyuban Sinau Programming — Purbalingga",
     communityRole: "Programming Instructor",
-    communityDescription:
-      "Taught HTML, CSS, basic JavaScript, VS Code, and GitHub through structured materials, hands-on sessions, and mini-projects for beginners.",
+    communityDetails: [
+      "Taught HTML, CSS, and basic JavaScript to 50+ beginner participants through structured modules and live coding, helping them build their first functional web pages.",
+      "Onboarded participants to VS Code and GitHub workflows while designing hands-on mini projects to reinforce practical problem-solving during in-person meetups.",
+    ],
     communityDate: "Sep — Oct 2024",
     workLabel: "03 / SELECTED WORK",
     workTitle: "A few things\nI’ve brought to life.",
@@ -189,6 +201,7 @@ export const skills = [
   [
     "HTML / CSS",
     "Laravel",
+    "Vue.js",
     "Next.js",
     "React",
     "Livewire",
@@ -225,17 +238,23 @@ export const experience = [
     role: "Full Stack Engineer",
     location: "Sidoarjo, Jawa Timur",
     dates: { id: "Agu — Nov 2026", en: "Aug — Nov 2026" },
-    tags: ["Fintech", "Laravel", "SaaS", "SonarQube"],
+    summary: {
+      id: "Perusahaan teknologi finansial yang menyediakan solusi pembayaran digital dan transaksi elektronik.",
+      en: "Financial technology company providing digital payment and electronic transaction solutions.",
+    },
+    tags: ["Fintech", "Laravel", "Vue.js", "SaaS", "SonarQube"],
     details: {
       id: [
-        "Mengembangkan aplikasi Laravel, termasuk pemantauan scheduled jobs dan proses background.",
-        "Membangun modul SaaS Winme Market untuk diintegrasikan ke aplikasi mitra serta fitur reward dan misi untuk platform Winme.",
-        "Meningkatkan kualitas aplikasi melalui perbaikan SonarQube, pengurangan technical debt, troubleshooting produksi, dan verifikasi deployment.",
+        "Memangkas waktu diagnosis insiden hingga ~50% dengan merancang sistem pemantauan terpusat dan pelacakan kegagalan untuk scheduled jobs Laravel agar akar masalah lebih cepat ditemukan.",
+        "Merancang dan mengembangkan modul SaaS Winme Market yang dapat disematkan ke aplikasi mitra eksternal untuk mengintegrasikan fitur pembayaran digital dan marketplace.",
+        "Membangun sistem gamifikasi reward dan misi secara full-stack untuk Winme menggunakan Vue.js guna mendorong keterlibatan pengguna, aktivitas berulang, dan retensi.",
+        "Menyelesaikan 1.000+ temuan kualitas kode SonarQube hingga 0 pada codebase legacy dengan quality gate yang diperketat sambil menjaga stabilitas deployment pra-rilis.",
       ],
       en: [
-        "Developed Laravel applications, including monitoring for scheduled jobs and background processes.",
-        "Built the Winme Market SaaS module for integration into partner applications, plus reward and mission features for the Winme platform.",
-        "Improved application quality through SonarQube fixes, technical debt reduction, production troubleshooting, and deployment verification.",
+        "Cut incident diagnosis time by ~50% by engineering centralized monitoring and failure tracking for Laravel scheduled jobs, helping developers pinpoint root causes faster.",
+        "Architected and developed the embeddable Winme Market SaaS module, enabling external partner applications to integrate digital payment and marketplace features.",
+        "Built a full-stack gamification reward and mission system for Winme using Vue.js to drive user engagement, repeat activity, and retention.",
+        "Resolved 1,000+ SonarQube code-quality issues down to 0 in a legacy codebase under tightened quality gates while maintaining pre-release deployment stability.",
       ],
     },
   },
@@ -244,15 +263,21 @@ export const experience = [
     role: "Freelance Full Stack Developer",
     location: "Purwokerto",
     dates: { id: "Jan — Apr 2026", en: "Jan — Apr 2026" },
-    tags: ["Business applications", "AI automation", "API integration"],
+    summary: {
+      id: "Perusahaan konsultasi teknologi dan rekayasa perangkat lunak.",
+      en: "A technology consulting and software engineering company.",
+    },
+    tags: ["Business applications", "POS", "AI automation", "API integration"],
     details: {
       id: [
-        "Mengembangkan platform turnamen padel Marii Cup dan aplikasi Point of Sales untuk manajemen car wash.",
-        "Membangun otomasi artikel berbasis AI dengan integrasi Blogspot API serta generator demo website untuk mempercepat alur kerja digital.",
+        "Menghadirkan 2 aplikasi web produksi untuk menyederhanakan operasional klien: platform turnamen padel (mariicup.com) dan sistem Point of Sales (POS) car wash kustom (carwash.ozolab.id).",
+        "Memangkas waktu penyusunan hingga publikasi artikel sebesar 80% dengan membangun generator artikel otomatis berbasis AI yang terintegrasi dengan Blogspot API (autopost.ozolab.id).",
+        "Mempercepat pembuatan demo website penjualan dari hitungan hari menjadi di bawah 5 menit dengan merancang generator dinamis berbasis AI untuk pratinjau klien sesuai kebutuhan (ozolab.id).",
       ],
       en: [
-        "Developed the Marii Cup padel tournament platform and a Point of Sales application for car wash management.",
-        "Built AI-powered article automation with Blogspot API integration and a website demo generator to streamline digital workflows.",
+        "Delivered 2 production web applications to streamline client operations: a Padel tournament platform (mariicup.com) and a custom car wash POS system (carwash.ozolab.id).",
+        "Cut article drafting and publishing turnaround time by 80% by building an AI automated article generator integrated with the Blogspot API (autopost.ozolab.id).",
+        "Accelerated sales website demo creation from days to under 5 minutes by engineering an AI-powered dynamic generator for customizable on-demand client previews (ozolab.id).",
       ],
     },
   },
@@ -261,17 +286,23 @@ export const experience = [
     role: "Intern Full Stack Developer",
     location: "Sokaraja, Purwokerto",
     dates: { id: "Agu 2025 — Feb 2026", en: "Aug 2025 — Feb 2026" },
+    summary: {
+      id: "Perusahaan konsultasi teknologi dan rekayasa perangkat lunak yang berbasis di Sokaraja (Purwokerto), Jawa Tengah.",
+      en: "A technology consulting and software engineering company based in Sokaraja (Purwokerto), Central Java.",
+    },
     tags: ["Laravel", "PostgreSQL", "TALL Stack", "RAG"],
     details: {
       id: [
-        "Mengembangkan modul IGD dan laboratorium pada Sistem Informasi Rumah Sakit menggunakan Laravel dan PostgreSQL.",
-        "Membangun LMS responsif dengan TALL Stack yang diadopsi dan digunakan oleh SMP Perantara, Sokaraja.",
-        "Mengintegrasikan tutor AI berbasis RAG dengan chatbot interaktif dan evaluasi jawaban otomatis, bekerja sama dengan tim engineering.",
+        "Membangun LMS responsif dengan TALL Stack untuk SMP Perantara Sokaraja, memangkas beban penilaian dan administrasi kelas guru hingga 60%.",
+        "Menyediakan dukungan belajar 24/7 dan evaluasi jawaban otomatis dengan mengintegrasikan chatbot tutor AI berbasis RAG yang memberikan penjelasan real-time selaras dengan kurikulum.",
+        "Mengembangkan modul Sistem Informasi Rumah Sakit pada 2 unit kritis (IGD dan Laboratorium) menggunakan Laravel dan PostgreSQL untuk menyederhanakan pelacakan hasil lab.",
+        "Merilis 100% fitur medis dan akademik yang ditugaskan ke lingkungan produksi melalui kolaborasi dengan tim engineering untuk membangun modul full-stack yang mudah dirawat.",
       ],
       en: [
-        "Engineered Emergency Room and Laboratory modules for a Hospital Information System using Laravel and PostgreSQL.",
-        "Built a responsive TALL Stack LMS adopted and actively used by SMP Perantara in Sokaraja.",
-        "Integrated a RAG-based AI tutor with an interactive chatbot and automated answer evaluation, collaborating with the engineering team.",
+        "Built a responsive LMS with the TALL Stack for SMP Perantara Sokaraja, cutting teachers' grading and class administration workload by up to 60%.",
+        "Provided 24/7 learning support and automated answer evaluation by integrating a RAG-based AI tutoring chatbot delivering real-time, curriculum-grounded explanations.",
+        "Engineered Hospital Information System modules across 2 critical units (IGD and Laboratory) using Laravel and PostgreSQL to streamline lab result tracking.",
+        "Delivered 100% of assigned medical and academic features to production by collaborating with the engineering team to build maintainable full-stack modules.",
       ],
     },
   },
@@ -287,8 +318,8 @@ export const projects = [
     type: { id: "EDUCATION · AI", en: "EDUCATION · AI" },
     tags: ["Laravel", "Livewire", "RAG", "PostgreSQL"],
     description: {
-      id: "Platform belajar dengan tutor AI berbasis dokumen dan evaluasi jawaban otomatis. Digunakan oleh SMP Perantara, Sokaraja.",
-      en: "A learning platform with a document-grounded AI tutor and automated answer evaluation. Used by SMP Perantara in Sokaraja.",
+      id: "Platform belajar TALL Stack yang memangkas beban penilaian dan administrasi guru hingga 60%, dilengkapi tutor AI berbasis RAG dan evaluasi jawaban otomatis. Digunakan oleh SMP Perantara, Sokaraja.",
+      en: "A TALL Stack learning platform cutting teachers' grading and admin workload by up to 60%, featuring a document-grounded RAG AI tutor and automated evaluation. Used by SMP Perantara in Sokaraja.",
     },
     url: "http://belajar.smp-perantara.sch.id/",
   },
@@ -298,10 +329,10 @@ export const projects = [
     category: "web",
     visual: "winme",
     type: { id: "FINTECH · SAAS", en: "FINTECH · SAAS" },
-    tags: ["Laravel", "SaaS", "Partner integration"],
+    tags: ["Laravel", "Vue.js", "SaaS", "Partner integration"],
     description: {
-      id: "Modul SaaS yang dapat disematkan ke aplikasi mitra, serta sistem reward dan misi untuk mendukung interaksi pengguna Winme.",
-      en: "An embeddable SaaS module for partner applications, plus a reward and mission system to support engagement on Winme.",
+      id: "Modul SaaS yang dapat disematkan ke aplikasi mitra untuk integrasi pembayaran digital dan marketplace, serta sistem gamifikasi reward dan misi berbasis Vue.js.",
+      en: "An embeddable SaaS module enabling partner apps to integrate digital payment and marketplace features, plus a Vue.js gamification reward and mission system.",
     },
   },
   {
@@ -325,8 +356,8 @@ export const projects = [
     type: { id: "CONTENT · AUTOMATION", en: "CONTENT · AUTOMATION" },
     tags: ["AI API", "Blogspot API", "Automation"],
     description: {
-      id: "Otomasi pembuatan artikel berbasis AI dengan integrasi Blogspot API untuk menyederhanakan alur publikasi konten.",
-      en: "AI-powered article generation with Blogspot API integration to simplify content publishing workflows.",
+      id: "Generator artikel otomatis berbasis AI dengan integrasi Blogspot API yang memangkas waktu penyusunan hingga publikasi artikel sebesar 80%.",
+      en: "AI-powered automated article generation with Blogspot API integration, cutting drafting and publishing turnaround time by 80%.",
     },
     url: "https://autopost.ozolab.id/login",
   },
@@ -338,8 +369,8 @@ export const projects = [
     type: { id: "WEBSITES · AI", en: "WEBSITES · AI" },
     tags: ["Laravel", "AI API", "Web generation"],
     description: {
-      id: "Generator demo website dinamis berbasis AI untuk mempercepat pembuatan solusi web bagi kebutuhan bisnis.",
-      en: "An AI-powered dynamic website demo generator that accelerates building web solutions for businesses.",
+      id: "Generator demo website dinamis berbasis AI yang mempercepat pembuatan pratinjau klien dari hitungan hari menjadi di bawah 5 menit.",
+      en: "An AI-powered dynamic website generator for customizable client previews, cutting demo creation from days to under 5 minutes.",
     },
     url: "https://ozolab.id",
   },

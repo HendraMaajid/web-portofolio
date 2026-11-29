@@ -24,6 +24,7 @@ export default function Experience({ language }) {
               <div className="experience-body">
                 <h3>{job.role}</h3>
                 <p className="company-name">{job.company}</p>
+                <p className="company-summary">{job.summary[language]}</p>
                 <ul>
                   {job.details[language].map((detail) => (
                     <li key={detail}>{detail}</li>
@@ -43,10 +44,13 @@ export default function Experience({ language }) {
           <div>
             <span className="eyebrow">{text.community}</span>
             <h3>
-              {text.communityRole}{" "}
-              <span>— HMIF / Paguyuban Sinau Programming</span>
+              {text.communityRole} <span>— {text.communityOrg}</span>
             </h3>
-            <p>{text.communityDescription}</p>
+            <ul className="community-list">
+              {text.communityDetails.map((detail) => (
+                <li key={detail}>{detail}</li>
+              ))}
+            </ul>
           </div>
           <span className="community-date">{text.communityDate}</span>
         </aside>

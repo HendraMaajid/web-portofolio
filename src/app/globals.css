@@ -672,6 +672,9 @@ body:has(.mobile-dialog[open]) {
   line-height: 1.8;
   color: var(--muted);
 }
+.thesis-secondary {
+  margin-top: 10px;
+}
 .skills-section {
   margin-top: 70px;
   border-top: 1px solid var(--line);
@@ -752,6 +755,11 @@ body:has(.mobile-dialog[open]) {
   font-size: 14px;
   margin-top: 3px;
 }
+.company-summary {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 6px;
+}
 .experience-body ul {
   list-style: disc;
   padding-left: 16px;
@@ -812,6 +820,22 @@ body:has(.mobile-dialog[open]) {
   color: var(--muted);
   margin-top: 7px;
   max-width: 700px;
+}
+.community-list {
+  list-style: disc;
+  padding-left: 16px;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  max-width: 720px;
+}
+.community-list li {
+  padding-left: 4px;
+  margin-block: 5px;
+}
+.community-list li::marker {
+  color: var(--accent);
+  font-size: 8px;
 }
 .community-date {
   margin-left: auto;

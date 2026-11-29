@@ -32,6 +32,7 @@ export default function About({ language }) {
               </strong>
             </div>
             <p className="thesis">{text.thesis}</p>
+            <p className="thesis thesis-secondary">{text.labAssistant}</p>
           </div>
         </div>
         <div className="skills-section">

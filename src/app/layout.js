@@ -17,10 +17,10 @@ const ovo = localFont({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://web-portofolio-hendra.vercel.app"),
+  metadataBase: new URL("https://hendramaajid.my.id"),
   title: "Hendra Latieful Maajid — Full Stack Developer",
   description:
-    "Portofolio Hendra Latieful Maajid, Full Stack Developer dari Banyumas. Pengalaman di fintech, Laravel, Next.js, SaaS, serta integrasi AI dan RAG.",
+    "Portofolio Hendra Latieful Maajid, Full Stack Developer dari Banyumas. Pengalaman di fintech, Laravel, Vue.js, Next.js, SaaS, serta integrasi AI dan RAG.",
   openGraph: {
     title: "Hendra Latieful Maajid — Full Stack Developer",
     description:
